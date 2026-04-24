@@ -1,0 +1,5 @@
+indic-transliteration
+deep-translator
+fastapi
+uvicorn[standard]
+python-dotenv
